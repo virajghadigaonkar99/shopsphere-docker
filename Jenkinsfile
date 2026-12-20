@@ -1,11 +1,7 @@
 pipeline {
 
 
-    agent {
-        label 'linux-agent'
-    }
-
-
+    agent any
     environment {
 
 
